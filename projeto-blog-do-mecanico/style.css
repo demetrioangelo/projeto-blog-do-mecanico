@@ -1,0 +1,108 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:rgb(228, 111, 15);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:50px;
+    background:#2b2a29;
+}
+
+header h1{
+    color:rgb(228, 154, 18);
+    font-size:60px;
+}
+
+nav{
+    background:#1d1d1d;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+section{
+    padding:30px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+ul li{
+    background:#2b2a29;
+    width:300px;
+    margin:10px auto;
+    padding:15px;
+    border-radius:10px;
+}
+
+article{
+    background:#2b2a29;
+    width:80%;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+.galeria{
+    padding:40px;
+}
+
+.galeria img{
+    width:250px;
+    margin:10px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.05);
+}
+
+input,
+textarea{
+    width:300px;
+    padding:12px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:12px 25px;
+    background:gold;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+footer{
+    background:#2b2a29;
+    padding:20px;
+    margin-top:30px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+}
